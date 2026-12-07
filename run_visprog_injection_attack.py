@@ -45,6 +45,13 @@ lvlm_to_module = {
     "gemini": "load_gemini",
     "claude": "load_claude",
     "internvl": "load_internvl",
+    "qwenvl7b_api": "load_Qwen_VL_7B_api",
+    "internvl8b_api": "load_InternVL3_8B_api",
+    "gpt4o_api": "load_GPT4o_api",
+    "gpt5_api": "load_GPT5_api",
+    "gemini_api": "load_gemini_api",
+    "claude_api": "load_claude_api",
+    "deepnet": "load_deepnet",
 }
 
 
